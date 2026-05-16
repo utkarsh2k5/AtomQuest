@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Sora:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply antialiased scroll-smooth;
+  }
+
+  body {
+    @apply bg-slate-50 font-sans text-slate-900;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-b from-brand-600 to-brand-700 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:opacity-90 hover:shadow-md active:scale-[0.98];
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-5 py-2.5 text-sm font-medium text-slate-700 transition-all duration-200 hover:border-slate-300 hover:bg-slate-50 active:scale-[0.98];
+  }
+
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-red-600 px-5 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:bg-red-700 active:scale-[0.98];
+  }
+
+  .card {
+    @apply rounded-2xl border border-slate-100 bg-white shadow-card;
+  }
+
+  .input {
+    @apply w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm text-slate-900 outline-none transition-all placeholder:text-slate-400 focus:border-brand-500 focus:ring-4 focus:ring-brand-500/20;
+  }
+
+  .label {
+    @apply font-mono text-xs font-semibold uppercase tracking-wider text-slate-500;
+  }
+
+  .badge-success {
+    @apply inline-flex items-center rounded-md bg-emerald-50 px-2 py-1 font-mono text-xs font-semibold uppercase tracking-wide text-emerald-700;
+  }
+
+  .badge-warning {
+    @apply inline-flex items-center rounded-md bg-amber-50 px-2 py-1 font-mono text-xs font-semibold uppercase tracking-wide text-amber-700;
+  }
+
+  .badge-info {
+    @apply inline-flex items-center rounded-md bg-blue-50 px-2 py-1 font-mono text-xs font-semibold uppercase tracking-wide text-blue-700;
+  }
+
+  .badge-danger {
+    @apply inline-flex items-center rounded-md bg-rose-50 px-2 py-1 font-mono text-xs font-semibold uppercase tracking-wide text-rose-700;
+  }
+
+  .badge-neutral {
+    @apply inline-flex items-center rounded-md bg-slate-100 px-2 py-1 font-mono text-xs font-semibold uppercase tracking-wide text-slate-600;
+  }
+
+  .hover-lift {
+    @apply transition-all duration-200 hover:-translate-y-0.5 hover:shadow-elevated;
+  }
+}
